@@ -1,6 +1,6 @@
 {
     "name": "kalnoy/nestedset",
-    "description": "Nested Set Model for Laravel 5.7 and up",
+    "description": "Nested Set Model for Laravel 13 and up",
     "keywords": [
         "laravel",
         "nested sets",
@@ -16,7 +16,7 @@
         }
     ],
     "require": {
-        "php": "^8.0",
+        "php": "^8.3",
         "illuminate/support": ">=13.0",
         "illuminate/database": ">=13.0",
         "illuminate/events": ">=13.0"

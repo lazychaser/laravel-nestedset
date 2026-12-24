@@ -613,8 +613,10 @@ MenuItem::with('descendants')->findOrFail($id); // WRONG
 Requirements
 ------------
 
-- PHP >= 5.4
-- Laravel >= 4.1
+For v7:
+
+- PHP ^8.3
+- Laravel >= 13.0
 
 It is highly suggested to use database that supports transactions (like MySql's InnoDb)
 to secure a tree from possible corruption.
